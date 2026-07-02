@@ -1,1 +1,1 @@
-# Compact Jr
+# CompAct Jr.
